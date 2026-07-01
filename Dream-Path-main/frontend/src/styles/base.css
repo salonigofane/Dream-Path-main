@@ -1,0 +1,28 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 15px; scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: var(--ff-sans);
+  background: var(--bg-root);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 { line-height: 1.25; font-weight: var(--fw-semi); letter-spacing: -.01em; }
+h1 { font-size: var(--fs-3xl); font-weight: var(--fw-extra); }
+h2 { font-size: var(--fs-xl); }
+h3 { font-size: var(--fs-md); }
+p { color: var(--text-secondary); }
+a { color: var(--accent-violet); text-decoration: none; }
+strong { color: var(--text-primary); font-weight: var(--fw-semi); }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+
+input, textarea, select, button { font-family: inherit; font-size: inherit; }
+
+::selection { background: rgba(99,102,241,.35); color: #fff; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-mid); border-radius: var(--r-full); }

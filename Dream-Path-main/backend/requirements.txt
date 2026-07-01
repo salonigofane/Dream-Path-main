@@ -1,0 +1,13 @@
+Flask==3.0.3
+Flask-Cors==4.0.1
+pymongo==4.7.2
+python-dotenv==1.0.1
+PyJWT==2.9.0
+openai==1.75.0
+firebase-admin>=6.5.0
+requests>=2.31.0
+spacy>=3.7.0
+scikit-learn>=1.4.0
+fuzzywuzzy[speedup]>=0.18.0
+python-Levenshtein>=0.25.0
+werkzeug>=3.0.0

@@ -1,0 +1,115 @@
+/* ── Panels / Cards ───────────────────────────────── */
+.panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-dim);
+  border-radius: var(--r-lg);
+  padding: var(--sp-6);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.panel:hover { border-color: var(--border-mid); }
+
+.accent-panel { background: var(--bg-accent); border-color: var(--border-mid); }
+.hero-panel {
+  background: var(--grad-card-a);
+  border-color: rgba(99,102,241,.20);
+  padding: var(--sp-10) var(--sp-8);
+}
+.empty-panel { text-align: center; padding: var(--sp-16) var(--sp-8); }
+
+/* ── Section Heads ────────────────────────────────── */
+.section-head {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: var(--sp-4); margin-bottom: var(--sp-5); flex-wrap: wrap;
+}
+.compact-head { margin-bottom: var(--sp-3); }
+.action-group { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
+
+/* ── Eyebrow / Labels ─────────────────────────────── */
+.eyebrow {
+  font-size: var(--fs-xs); font-weight: var(--fw-semi); text-transform: uppercase;
+  letter-spacing: .08em; color: var(--accent-violet); margin-bottom: var(--sp-1);
+}
+.mini-label {
+  font-size: var(--fs-xs); font-weight: var(--fw-medium);
+  color: var(--text-muted); text-transform: uppercase; letter-spacing: .06em;
+}
+.muted { color: var(--text-muted); font-size: var(--fs-sm); }
+.supporting-copy { color: var(--text-secondary); font-size: var(--fs-sm); max-width: 60ch; margin-top: var(--sp-2); }
+.lead { font-size: var(--fs-lg); color: var(--text-secondary); max-width: 52ch; margin-top: var(--sp-3); }
+
+/* ── Buttons ──────────────────────────────────────── */
+.primary-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-6); border: none; border-radius: var(--r-full);
+  background: var(--grad-btn); color: #fff; font-weight: var(--fw-semi);
+  font-size: var(--fs-sm); cursor: pointer; letter-spacing: .01em;
+  transition: all var(--dur-normal) var(--ease-out);
+  box-shadow: 0 2px 16px rgba(99,102,241,.30);
+}
+.primary-button:hover { transform: translateY(-1px); box-shadow: 0 4px 24px rgba(99,102,241,.45); }
+.primary-button:active { transform: translateY(0); }
+.primary-button:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+
+.ghost-button {
+  display: inline-flex; align-items: center; gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-4); border: 1px solid var(--border-mid);
+  border-radius: var(--r-full); background: transparent;
+  color: var(--text-secondary); font-size: var(--fs-xs); font-weight: var(--fw-medium);
+  cursor: pointer; transition: all var(--dur-fast) var(--ease-out);
+}
+.ghost-button:hover { border-color: var(--accent-violet); color: var(--accent-violet); background: rgba(99,102,241,.06); }
+
+/* ── Chips / Badges ───────────────────────────────── */
+.chip {
+  display: inline-block; padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--r-full); font-size: var(--fs-xs); font-weight: var(--fw-medium);
+  border: 1px solid var(--border-dim);
+}
+.chip.neutral { background: rgba(120,120,200,.08); color: var(--text-secondary); }
+.chip.positive { background: rgba(52,211,153,.10); color: var(--accent-emerald); border-color: rgba(52,211,153,.20); }
+.chip.alert { background: rgba(251,113,133,.10); color: var(--accent-rose); border-color: rgba(251,113,133,.20); }
+.chip-wrap { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin-top: var(--sp-2); }
+.compact-chip-wrap { gap: var(--sp-1); margin-top: var(--sp-2); }
+
+.status-chip {
+  padding: var(--sp-1) var(--sp-3); border-radius: var(--r-full);
+  font-size: var(--fs-xs); font-weight: var(--fw-medium);
+  background: rgba(52,211,153,.10); color: var(--accent-emerald);
+  border: 1px solid rgba(52,211,153,.20);
+}
+
+.score-pill {
+  padding: var(--sp-1) var(--sp-4); border-radius: var(--r-full);
+  font-size: var(--fs-sm); font-weight: var(--fw-bold);
+  background: var(--grad-btn); color: #fff;
+}
+
+.priority-badge {
+  padding: var(--sp-1) var(--sp-3); border-radius: var(--r-full);
+  font-size: var(--fs-xs); font-weight: var(--fw-semi);
+  background: rgba(251,191,36,.10); color: var(--accent-amber);
+}
+.priority-badge.high { background: rgba(251,113,133,.12); color: var(--accent-rose); }
+
+.pill {
+  padding: var(--sp-2) var(--sp-4); border: 1px solid var(--border-dim);
+  border-radius: var(--r-full); background: transparent;
+  color: var(--text-muted); font-size: var(--fs-xs); font-weight: var(--fw-medium);
+  cursor: pointer; transition: all var(--dur-fast) var(--ease-out);
+}
+.pill:hover { border-color: var(--border-bright); color: var(--text-secondary); }
+.pill.active { background: var(--accent-indigo); color: #fff; border-color: var(--accent-indigo); }
+
+/* ── Status Dots ──────────────────────────────────── */
+.status-dot {
+  width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 6px;
+  background: var(--text-muted);
+}
+.status-dot.online { background: var(--accent-emerald); box-shadow: 0 0 8px rgba(52,211,153,.5); }
+.status-dot.warning { background: var(--accent-amber); box-shadow: 0 0 8px rgba(251,191,36,.4); }
+
+/* ── Banner ───────────────────────────────────────── */
+.banner { padding: var(--sp-3) var(--sp-5); border-radius: var(--r-md); font-size: var(--fs-sm); font-weight: var(--fw-medium); }
+.error-banner { background: rgba(251,113,133,.12); color: var(--accent-rose); border: 1px solid rgba(251,113,133,.20); }
+.error-text { color: var(--accent-rose); font-size: var(--fs-sm); margin-top: var(--sp-2); }
+.progress-message { color: var(--accent-emerald); font-size: var(--fs-sm); margin-top: var(--sp-3); }

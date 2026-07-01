@@ -1,0 +1,69 @@
+:root {
+  /* ── Surface palette ─────────────────────────────── */
+  --bg-root:       #06060e;
+  --bg-body:       #0b0b18;
+  --bg-surface:    #111126;
+  --bg-elevated:   #171738;
+  --bg-glass:      rgba(20, 20, 50, .55);
+  --bg-accent:     #16163a;
+  --bg-hover:      #1d1d48;
+  --bg-input:      #0e0e22;
+
+  /* ── Border ──────────────────────────────────────── */
+  --border-dim:    rgba(120, 120, 200, .10);
+  --border-mid:    rgba(120, 120, 200, .18);
+  --border-bright: rgba(140, 140, 255, .30);
+
+  /* ── Text ────────────────────────────────────────── */
+  --text-primary:   #eaeaff;
+  --text-secondary: #9a9ac0;
+  --text-muted:     #636390;
+  --text-inverse:   #06060e;
+
+  /* ── Brand accents ───────────────────────────────── */
+  --accent-violet:  #8b5cf6;
+  --accent-indigo:  #6366f1;
+  --accent-cyan:    #22d3ee;
+  --accent-emerald: #34d399;
+  --accent-amber:   #fbbf24;
+  --accent-rose:    #fb7185;
+  --accent-sky:     #38bdf8;
+
+  /* ── Gradients ───────────────────────────────────── */
+  --grad-hero:      linear-gradient(135deg, #6366f1 0%, #8b5cf6 40%, #a78bfa 100%);
+  --grad-btn:       linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  --grad-card-a:    linear-gradient(160deg, rgba(99,102,241,.12) 0%, rgba(139,92,246,.06) 100%);
+  --grad-card-b:    linear-gradient(160deg, rgba(34,211,238,.10) 0%, rgba(56,189,248,.05) 100%);
+  --grad-card-c:    linear-gradient(160deg, rgba(52,211,153,.10) 0%, rgba(251,191,36,.05) 100%);
+  --grad-card-d:    linear-gradient(160deg, rgba(251,113,133,.10) 0%, rgba(251,191,36,.05) 100%);
+
+  /* ── Spacing ─────────────────────────────────────── */
+  --sp-1: .25rem; --sp-2: .5rem; --sp-3: .75rem; --sp-4: 1rem;
+  --sp-5: 1.25rem; --sp-6: 1.5rem; --sp-8: 2rem; --sp-10: 2.5rem;
+  --sp-12: 3rem; --sp-16: 4rem; --sp-20: 5rem;
+
+  /* ── Typography ──────────────────────────────────── */
+  --ff-sans:  'Inter', system-ui, -apple-system, sans-serif;
+  --ff-mono:  'JetBrains Mono', ui-monospace, monospace;
+  --fs-xs: .72rem; --fs-sm: .8rem; --fs-base: .9rem; --fs-md: 1rem;
+  --fs-lg: 1.15rem; --fs-xl: 1.35rem; --fs-2xl: 1.65rem;
+  --fs-3xl: 2.1rem; --fs-4xl: 2.8rem;
+  --fw-light: 300; --fw-normal: 400; --fw-medium: 500;
+  --fw-semi: 600; --fw-bold: 700; --fw-extra: 800;
+
+  /* ── Radii ───────────────────────────────────────── */
+  --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-xl: 20px; --r-full: 999px;
+
+  /* ── Shadows ─────────────────────────────────────── */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,.35);
+  --shadow-md:  0 4px 16px rgba(0,0,0,.40);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,.50);
+  --shadow-glow: 0 0 40px rgba(99,102,241,.15);
+
+  /* ── Transitions ─────────────────────────────────── */
+  --ease-out: cubic-bezier(.22,1,.36,1);
+  --dur-fast: 150ms; --dur-normal: 250ms; --dur-slow: 400ms;
+
+  /* ── Layout ──────────────────────────────────────── */
+  --sidebar-w: 280px;
+}
